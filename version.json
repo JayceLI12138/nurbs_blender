@@ -1,0 +1,18 @@
+{
+    "version":  "2.8.6",
+    "stage":  "alpha-beta",
+    "date":  "2026-12-28",
+    "blender_min":  "4.2.0",
+    "blender_max":  "5.4.x",
+    "platform":  "windows-x64",
+    "changelog":  "v2.8.6 Alpha/Beta 测试版发布：独立大面工作台、历史特征树非破坏性建模、OCCT 8.0.1 工业实体与曲面内核、Creo/Rhino/Blender 多习惯鼠标交互、热力图与斑马纹分析",
+    "download_page":  "https://github.com/JayceLI12138/nurbs_blender/releases",
+    "download_url":  "https://github.com/JayceLI12138/nurbs_blender/releases/download/v2.8.6/Nurbs_Blender_v2.8.6.zip",
+    "history":  [
+                    {
+                        "version":  "2.8.6",
+                        "date":  "2026-12-28",
+                        "notes":  "v2.8.6 Alpha/Beta 测试版发布：独立大面工作台、历史特征树非破坏性建模、OCCT 8.0.1 工业实体与曲面内核、Creo/Rhino/Blender 多习惯鼠标交互、热力图与斑马纹分析"
+                    }
+                ]
+}
