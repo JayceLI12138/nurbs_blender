@@ -1,6 +1,6 @@
 # Nurbs Blender
 
-> **当前版本：v2.8.6（Alpha / Beta 早期测试版）**
+> **当前版本：1.00R1（Alpha / Beta 早期测试版）**
 >
 > 本插件目前仍处于早期测试阶段，功能尚未完全定型，可能存在各类 Bug 或特定操作下的异常。请勿直接用于未备份的重要生产工程，操作前请随时 `Ctrl+S` 保存。
 
@@ -21,7 +21,7 @@
 
 ## 下载与安装
 
-请前往右侧 **[Releases 页面](https://github.com/JayceLI12138/nurbs_blender/releases)** 下载最新版本的 `Nurbs_Blender_v2.8.6.zip`。
+请前往右侧 **[Releases 页面](https://github.com/JayceLI12138/nurbs_blender/releases)** 下载最新版本的 `Nurbs_Blender_1.00R1.zip`。
 
 ### 环境要求
 - **操作系统**：Windows 10 / 11（64 位 windows-x64）
@@ -29,14 +29,14 @@
 - **系统运行库**：常见 Microsoft Visual C++ 2015–2022 Redistributable (x64)（绝大多数系统已自带）
 
 ### 方式一：Blender 内置一键安装（推荐）
-1. **不要解压**下载的 `Nurbs_Blender_v2.8.6.zip`。
+1. **不要解压**下载的 `Nurbs_Blender_1.00R1.zip`。
 2. 打开 Blender → 顶部菜单 **编辑 (Edit)** → **偏好设置 (Preferences)**。
 3. 左侧选择 **插件 (Add-ons)**（或 **获取扩展 Get Extensions**）→ 点击右上角下拉箭头 ⌄ → **从磁盘安装... (Install from Disk...)**。
-4. 选中 `Nurbs_Blender_v2.8.6.zip` → 点击安装并勾选启用 **Nurbs Blender**。
+4. 选中 `Nurbs_Blender_1.00R1.zip` → 点击安装并勾选启用 **Nurbs Blender 1.00R1**。
 5. 重启一次 Blender 即可生效。
 
 ### 方式二：手动解压安装
-1. 将 `Nurbs_Blender_v2.8.6.zip` 解压得到 `nurbs_blender` 文件夹（确保内部直接可见 `__init__.py`，切勿套两层同名文件夹）。
+1. 将 `Nurbs_Blender_1.00R1.zip` 解压得到 `nurbs_blender` 文件夹（确保内部直接可见 `__init__.py`、`blender_manifest.toml`、`icons`、`native`，切勿套两层同名文件夹）。
 2. 复制到以下**任一**目录（切勿重复安装多份）：
    - `%APPDATA%\Blender Foundation\Blender\<版本号>\scripts\addons\nurbs_blender`
    - 或 `<Blender安装目录>\<版本号>\scripts\addons_core\nurbs_blender`
